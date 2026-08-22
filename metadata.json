@@ -1,0 +1,6 @@
+{
+  "name": "Room Declutter & Organization AI",
+  "description": "Upload room photos to analyze clutter zones, get structured organization plans, keep/donate/discard triage, and chat with an AI home organizing coach.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
